@@ -7,7 +7,7 @@
   },
   {
     "city_id": 2,
-    "city": "Los Angelas",
+    "city": "Los Angeles",
     "state": "CA",
     "region": "West"
   },
@@ -26,7 +26,7 @@
   {
     "city_id": 5,
     "city": "Phoenix",
-    "state": "AZ",
+    "state": "TX",
     "region": "Southwest"
   },
   {
@@ -45,7 +45,7 @@
     "city_id": 8,
     "city": "San Diego",
     "state": "CA",
-    "region": "West"
+    "region": "East"
   },
   {
     "city_id": 9,
